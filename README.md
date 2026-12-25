@@ -1,5 +1,9 @@
 # Closing the Harmonic Gap: Exact Identity Testing for Zipfian Distributions
 
+How many samples are needed to test goodness of fit to a Zipf distribution whose probabilities are proportional to reciprocal rank?
+
+[Full text](https://andotheror.github.io/p/closing-the-harmonic-gap-exact-identity-testing-for-zipfian-distributi.pdf) | [Paper page](https://andotheror.github.io/p/closing-the-harmonic-gap-exact-identity-testing-for-zipfian-distributi.html) | [DOI](https://doi.org/10.5281/zenodo.22065366)
+
 ## Abstract
 
 Instance-optimal identity testing asks how many samples are needed to test an unknown discrete distribution against a specific known null. Existing characterizations truncate a constant multiple of the testing radius. This is usually harmless, but it creates a polynomial gap for the harmonic null $q_i\propto1/i$, the canonical obstruction highlighted in a 2024 COLT open problem. We give a constant-factor characterization for the full Zipfian class $q_i\asymp1/(Li)$. Let $m_q(\varepsilon)$ be the last index whose strict suffix has null mass at least $\varepsilon$. Throughout the nondegenerate range, 
